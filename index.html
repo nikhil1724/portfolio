@@ -1,199 +1,587 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nikhil Kanneboina | Portfolio</title>
+    <title>Nikhil Kanneboina | Full Stack Developer</title>
     <meta
-      name="description"
-      content="Portfolio of Nikhil Kanneboina - AI & ML student, aspiring Data Analyst and Software Engineer."
+        name="description"
+        content="Full Stack Developer | React • Flask • MySQL | Building scalable web applications. Solved 100+ DSA problems. Available for internships."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lexend:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="hero" id="home">
-      <nav class="nav container">
-        <a href="#home" class="logo">NK</a>
-        <div class="nav-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
 
-      <section class="hero-content container hero-layout">
-        <div>
-          <p class="eyebrow">AI & ML Student</p>
-          <h1>Kanneboina Nikhil</h1>
-          <p class="subtitle">
-            Motivated B.Tech student specializing in Artificial Intelligence and
-            Machine Learning, with strong foundations in Python, SQL, data analysis,
-            and web development.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
-            <a class="btn btn-download" href="resume.pdf" download>Download Resume</a>
-            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
-          </div>
-          <div class="social-links">
-            <a href="https://github.com/nikhil1724" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/nikhil-kanneboina-32635a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
+      <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">NK</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#dsa" class="nav-link">Problem Solving</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
         </div>
+    </nav>
 
-        <aside class="profile-card">
-          <img src="profile-placeholder.svg" alt="Profile photo of Kanneboina Nikhil" />
-          <h3>Kanneboina Nikhil</h3>
-          <p>Hyderabad, Telangana, India</p>
-        </aside>
-      </section>
-    </header>
+    <!-- Floating Social Icons -->
+    <div class="floating-social">
+        <a href="https://github.com/nikhil1724" target="_blank" rel="noopener" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/nikhil-kanneboina-32635a2a9" target="_blank" rel="noopener" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://www.leetcode.com/" target="_blank" rel="noopener" title="LeetCode">
+            <i class="fas fa-code"></i>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-gradient"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge animate-slide-up">
+                        <span class="badge-dot"></span>
+                        <span>Full Stack Developer</span>
+                    </div>
+                    <h1 class="hero-title animate-slide-up" style="animation-delay: 0.1s">
+                        Kanneboina Nikhil
+                    </h1>
+                    <p class="hero-subtitle animate-slide-up" style="animation-delay: 0.2s">
+                        Full-stack developer skilled in <span class="highlight">React, Flask, and MySQL</span>, passionate about building scalable web applications and solving real-world problems.
+                    </p>
+                    <div class="hero-buttons animate-slide-up" style="animation-delay: 0.3s">
+                        <a href="KANNEBOINA NIKHIL.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-download"></i> View Resume
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i> Get in Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image animate-float">
+                    <div class="profile-wrapper">
+                        <img src="profile-placeholder.svg" alt="Kanneboina Nikhil" class="profile-img" />
+                        <div class="profile-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <main>
-      <section id="about" class="section container">
-        <h2>Career Objective</h2>
-        <p>
-          Seeking an AI/ML, Data Analyst, or Software Engineer internship to apply
-          technical skills, analytical thinking, and problem-solving abilities to
-          real-world projects.
-        </p>
-      </section>
-
-      <section id="skills" class="section container">
-        <h2>Technical Skills</h2>
-        <div class="grid three">
-          <article class="card">
-            <h3>Programming</h3>
-            <p>Python, SQL</p>
-          </article>
-          <article class="card">
-            <h3>Web Technologies</h3>
-            <p>HTML, CSS, JavaScript</p>
-          </article>
-          <article class="card">
-            <h3>Database</h3>
-            <p>MySQL</p>
-          </article>
-          <article class="card">
-            <h3>Tools</h3>
-            <p>Git, GitHub, Jupyter Notebook, VS Code</p>
-          </article>
-          <article class="card">
-            <h3>Soft Skills</h3>
-            <p>Problem Solving, Team Collaboration, Communication Skills</p>
-          </article>
-          <article class="card">
-            <h3>Languages</h3>
-            <p>English (Professional), Telugu (Native)</p>
-          </article>
+      <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a <strong>B.Tech CSE student</strong> at MLR Institute of Technology (CGPA: 8.86), passionate about building efficient, scalable web applications. With hands-on experience in <strong>full-stack development</strong>, I specialize in creating responsive frontends with React and robust backends with Flask.
+                    </p>
+                    <p>
+                        Beyond web development, I'm deeply invested in <strong>Data Structures & Algorithms</strong>, having solved <strong>100+ problems</strong> across multiple platforms. I love tackling challenging problems and continuously learning new technologies.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me participating in hackathons, exploring new frameworks, or mentoring peers. I'm currently open to <strong>internships and exciting projects</strong> where I can contribute and grow.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Production Projects</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">DSA Problems</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Hackathons</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
 
-      <section id="projects" class="section container">
-        <h2>Projects</h2>
-        <div class="grid two">
-          <article class="card project">
-            <h3>FoundX</h3>
-            <p class="tech">HTML, CSS, JavaScript, MongoDB</p>
-            <p>
-              Built a lost item recovery website where users register items and
-              generate a unique 12-digit code for easy identification and tracking.
-            </p>
-          </article>
+      <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i> Languages
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">🐍</span>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">☕</span>
+                            <span>Java</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔤</span>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">📊</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+                </div>
 
-          <article class="card project">
-            <h3>Cotton Leaf Disease Prediction</h3>
-            <p class="tech">Python, OpenCV, Machine Learning</p>
-            <p>
-              Developing a model to identify and classify diseases in cotton
-              leaves from image datasets to support early detection and reduce crop
-              damage.
-            </p>
-          </article>
+                <!-- Frontend -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-paint-brush"></i> Frontend
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">⚛️</span>
+                            <span>React</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🎨</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">✨</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
 
-          <article class="card project">
-            <h3>Gamified Digital Learning Platform (Ongoing)</h3>
-            <p class="tech">Python, Flask, HTML, CSS, JavaScript</p>
-            <p>
-              Building an interactive learning platform with quizzes, badges,
-              leaderboards, and progress tracking to improve student engagement.
-            </p>
-          </article>
+                <!-- Backend -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-server"></i> Backend
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">🔥</span>
+                            <span>Flask</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔌</span>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔐</span>
+                            <span>JWT Auth</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Databases & Tools -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-tools"></i> Tools & DB
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">🗄️</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🔀</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">💻</span>
+                            <span>VS Code</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Concepts -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-brain"></i> Core CS
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">📚</span>
+                            <span>DSA</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🎯</span>
+                            <span>OOP</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">⚙️</span>
+                            <span>Algorithms</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-heart"></i> Soft Skills
+                    </h3>
+                    <div class="skill-cards">
+                        <div class="skill-card">
+                            <span class="skill-icon">💬</span>
+                            <span>Communication</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">🤝</span>
+                            <span>Teamwork</span>
+                        </div>
+                        <div class="skill-card">
+                            <span class="skill-icon">👨‍💼</span>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
 
-      <section id="education" class="section container">
-        <h2>Education</h2>
-        <div class="timeline">
-          <article class="timeline-item">
-            <h3>MLR Institute of Technology, Telangana</h3>
-            <p>B.Tech in CSE (AI & ML) | 2023 – 2027</p>
-            <p><strong>CGPA:</strong> 8.86 / 10</p>
-          </article>
+      <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Gamified Learning Platform</h3>
+                        <p class="project-tech">React • Flask • MySQL • JWT</p>
+                        <p class="project-description">
+                            Developed a gamified learning platform featuring quizzes, coding challenges, XP system, and leaderboards for interactive learning. Implemented JWT authentication, REST APIs, analytics dashboard, and progress tracking.
+                        </p>
+                        <div class="project-features">
+                            <span class="feature-tag">Quizzes</span>
+                            <span class="feature-tag">Leaderboards</span>
+                            <span class="feature-tag">Analytics</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="#" class="btn-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/nikhil1724" class="btn-link" target="_blank">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-          <article class="timeline-item">
-            <h3>MJPTBCWRJC, Telangana</h3>
-            <p>Intermediate (MPC) | 2021 – 2023</p>
-            <p><strong>Percentage:</strong> 97.8%</p>
-          </article>
-
-          <article class="timeline-item">
-            <h3>MJPTBCWREIS, Telangana</h3>
-            <p>Class X | 2020 – 2021</p>
-            <p><strong>Percentage:</strong> 100%</p>
-          </article>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-search"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Campus Lost & Found Portal</h3>
+                        <p class="project-tech">React • Flask • REST APIs • MySQL</p>
+                        <p class="project-description">
+                            Built a full-stack lost and found management platform with authentication, item search/filtering, messaging system, and admin dashboard for efficient item tracking and management.
+                        </p>
+                        <div class="project-features">
+                            <span class="feature-tag">Search</span>
+                            <span class="feature-tag">Messaging</span>
+                            <span class="feature-tag">Admin Panel</span>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="#" class="btn-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i> Live Demo
+                            </a>
+                            <a href="https://github.com/nikhil1724" class="btn-link" target="_blank">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
 
-      <section class="section container">
-        <h2>Certifications & Activities</h2>
-        <div class="grid two">
-          <article class="card">
-            <h3>Certifications</h3>
-            <ul>
-              <li>Internet of Things (IoT) – NPTEL</li>
-              <li>HackerRank Skill Badges: Java</li>
-            </ul>
-          </article>
-          <article class="card">
-            <h3>Achievements / Activities</h3>
-            <ul>
-              <li>Participated in CODE BATTLE – 2K25 (24-hour national hackathon)</li>
-              <li>Active in technical, non-technical, and cultural events including Fire Flow</li>
-              <li>Strengthened teamwork, problem-solving, and time-management skills</li>
-            </ul>
-          </article>
-        </div>
-      </section>
+      <!-- Problem Solving Section -->
+    <section id="dsa" class="section dsa-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Problem Solving & DSA</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="dsa-content">
+                <div class="dsa-stats">
+                    <div class="dsa-stat">
+                        <div class="dsa-number">100+</div>
+                        <div class="dsa-label">Problems Solved</div>
+                    </div>
+                    <div class="dsa-stat">
+                        <div class="dsa-number">Expert</div>
+                        <div class="dsa-label">Level Achieved</div>
+                    </div>
+                </div>
 
-      <section id="contact" class="section container contact">
-        <h2>Contact</h2>
-        <p>Open to internships and collaboration opportunities.</p>
-        <div class="contact-links">
-          <a href="mailto:nikhilkanneboina206@gmail.com">nikhilkanneboina206@gmail.com</a>
-          <a href="tel:+916300178897">+91 63001 78897</a>
-          <a href="https://github.com/nikhil1724" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/nikhil-kanneboina-32635a2a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
-          <span>Hyderabad, Telangana, India</span>
+                <div class="dsa-topics">
+                    <h3 class="dsa-subtitle">Strong Understanding of:</h3>
+                    <div class="topic-tags">
+                        <span class="topic-tag">Arrays</span>
+                        <span class="topic-tag">Linked Lists</span>
+                        <span class="topic-tag">Trees</span>
+                        <span class="topic-tag">Graphs</span>
+                        <span class="topic-tag">Sorting</span>
+                        <span class="topic-tag">Recursion</span>
+                        <span class="topic-tag">Dynamic Programming</span>
+                        <span class="topic-tag">Sliding Window</span>
+                        <span class="topic-tag">Binary Search</span>
+                        <span class="topic-tag">Greedy</span>
+                    </div>
+                </div>
+
+                <div class="coding-profiles">
+                    <h3 class="dsa-subtitle">Coding Profiles:</h3>
+                    <div class="profile-buttons">
+                        <a href="https://leetcode.com/" target="_blank" rel="noopener" class="profile-btn leetcode">
+                            <i class="fas fa-code"></i>
+                            <span>LeetCode</span>
+                        </a>
+                        <a href="https://www.hackerrank.com/" target="_blank" rel="noopener" class="profile-btn hackerrank">
+                            <i class="fas fa-trophy"></i>
+                            <span>HackerRank</span>
+                        </a>
+                        <a href="https://www.codechef.com/" target="_blank" rel="noopener" class="profile-btn codechef">
+                            <i class="fas fa-chef"></i>
+                            <span>CodeChef</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
-      </section>
+    </section>
+
+      <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>MLR Institute of Technology, Hyderabad</h3>
+                        <p class="timeline-date">2023 – 2027</p>
+                        <p class="timeline-degree">Bachelor of Technology in Computer Science & Engineering</p>
+                        <p class="timeline-gpa"><strong>CGPA:</strong> 8.86 / 10</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>MJPTBCWRJC (Boys), Hyderabad</h3>
+                        <p class="timeline-date">2021 – 2023</p>
+                        <p class="timeline-degree">Intermediate (MPC)</p>
+                        <p class="timeline-gpa"><strong>Percentage:</strong> 97.80%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>MJPTBCWREIS (Boys), Hyderabad</h3>
+                        <p class="timeline-date">2020 – 2021</p>
+                        <p class="timeline-degree">Secondary School Certificate (SSC)</p>
+                        <p class="timeline-gpa"><strong>CGPA:</strong> 10.0 / 10</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certifications-section">
+                <h3 class="section-subtitle">Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Agentic AI: AI Agents</h4>
+                        <p>CSI MLRIT & Sansah Innovations</p>
+                    </div>
+                    <div class="cert-card">
+                        <i class="fas fa-certificate"></i>
+                        <h4>Python Essentials 1 & 2</h4>
+                        <p>Cisco Networking Academy</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hackathons-section">
+                <h3 class="section-subtitle">Hackathons & Workshops</h3>
+                <div class="hackathon-grid">
+                    <div class="hackathon-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>HackWithAI</h4>
+                        <p>24-Hour AI Hackathon – KLH ACM (2026)</p>
+                    </div>
+                    <div class="hackathon-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>OpenSys Odyssey</h4>
+                        <p>CBIT (2026)</p>
+                    </div>
+                    <div class="hackathon-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>Code Battle 2k25</h4>
+                        <p>KLSVDIT (2025)</p>
+                    </div>
+                    <div class="hackathon-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>FireFlow</h4>
+                        <p>GDG MLRIT (2025)</p>
+                    </div>
+                    <div class="hackathon-card">
+                        <i class="fas fa-rocket"></i>
+                        <h4>AWS Cloud Trek</h4>
+                        <p>MLRIT (2025)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <p class="contact-intro">
+                    I'm always open to new opportunities, interesting projects, and collaboration. Feel free to reach out!
+                </p>
+
+                <div class="contact-grid">
+                    <a href="mailto:nikhilkanneboina206@gmail.com" class="contact-card email-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>nikhilkanneboina206@gmail.com</p>
+                    </a>
+
+                    <a href="tel:+916300178897" class="contact-card phone-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>(+91) 6300178897</p>
+                    </a>
+
+                    <a href="https://github.com/nikhil1724" target="_blank" rel="noopener" class="contact-card github-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>nikhil1724</p>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/nikhil-kanneboina-32635a2a9" target="_blank" rel="noopener" class="contact-card linkedin-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Nikhil Kanneboina</p>
+                    </a>
+
+                    <a href="https://www.leetcode.com/" target="_blank" rel="noopener" class="contact-card leetcode-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>LeetCode</h3>
+                        <p>100+ Problems</p>
+                    </a>
+
+                    <a href="https://www.hackerrank.com/" target="_blank" rel="noopener" class="contact-card hackerrank-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>HackerRank</h3>
+                        <p>Expert Level</p>
+                    </a>
+                </div>
+
+                <div class="location-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Based in Hyderabad, Telangana, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
-      <div class="container">
-        <p>© <span id="year"></span> Kanneboina Nikhil. All rights reserved.</p>
-      </div>
+        <div class="container">
+            <p>Designed & Developed by Kanneboina Nikhil</p>
+            <p class="footer-year">© <span id="year"></span> All rights reserved.</p>
+        </div>
     </footer>
 
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
