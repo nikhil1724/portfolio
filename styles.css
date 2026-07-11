@@ -525,10 +525,8 @@ a:hover {
    ABOUT SECTION
    ======================== */
 .about-content {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 3rem;
-  align-items: start;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .about-text p {
