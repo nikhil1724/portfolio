@@ -73,8 +73,17 @@ function initNavigation() {
     });
   });
   
-  // Update active link on scroll
-  window.addEventListener('scroll', updateActiveNavLink);
+  // Update active link on scroll (throttled with requestAnimationFrame for performance)
+  let isScrolling = false;
+  window.addEventListener('scroll', () => {
+    if (!isScrolling) {
+      window.requestAnimationFrame(() => {
+        updateActiveNavLink();
+        isScrolling = false;
+      });
+      isScrolling = true;
+    }
+  });
   updateActiveNavLink();
 }
 
