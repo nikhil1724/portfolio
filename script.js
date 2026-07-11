@@ -58,7 +58,7 @@ function initScrollProgress() {
 // ========================
 function initNavigation() {
   const navLinks = Array.from(document.querySelectorAll('.nav-link'));
-  const sections = Array.from(document.querySelectorAll('[id^="home"], [id^="about"], [id^="skills"], [id^="projects"], [id^="dsa"], [id^="education"], [id^="contact"]'));
+  const sections = Array.from(document.querySelectorAll('[id^="home"], [id^="about"], [id^="skills"], [id^="internships"], [id^="projects"], [id^="dsa"], [id^="education"], [id^="contact"]'));
   
   // Add smooth scrolling
   navLinks.forEach(link => {
@@ -88,6 +88,7 @@ function updateActiveNavLink() {
     { id: 'home', element: document.getElementById('home') },
     { id: 'about', element: document.getElementById('about') },
     { id: 'skills', element: document.getElementById('skills') },
+    { id: 'internships', element: document.getElementById('internships') },
     { id: 'projects', element: document.getElementById('projects') },
     { id: 'dsa', element: document.getElementById('dsa') },
     { id: 'education', element: document.getElementById('education') },
